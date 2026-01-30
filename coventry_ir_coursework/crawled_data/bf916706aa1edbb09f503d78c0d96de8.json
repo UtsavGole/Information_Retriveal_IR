@@ -1,0 +1,118 @@
+{
+    "source_url": "https://pureportal.coventry.ac.uk/en/persons/matthew-england/",
+    "publications": [
+        {
+            "title": "British Council MRes scholars - Women in STEM",
+            "authors": "Halford, A.",
+            "year": "0000",
+            "url": "https://pureportal.coventry.ac.uk/en/projects/british-council-mres-scholars-women-in-stem/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "An iterated greedy algorithm with variable reconstruction size for the obnoxious p-median problem",
+            "authors": "England, M.",
+            "year": "2025",
+            "url": "https://pureportal.coventry.ac.uk/en/publications/an-iterated-greedy-algorithm-with-variable-reconstruction-size-fo/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "Iterated Resultants and Rational Functions in Real Quantifier Elimination",
+            "authors": "England, M.",
+            "year": "2025",
+            "url": "https://pureportal.coventry.ac.uk/en/publications/iterated-resultants-and-rational-functions-in-real-quantifier-eli/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "On Projective Delineability",
+            "authors": "England, M.",
+            "year": "2025",
+            "url": "https://pureportal.coventry.ac.uk/en/publications/on-projective-delineability/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "Predicting At-Risk Programming Students in Small Imbalanced Datasets using Synthetic Data",
+            "authors": "Flood, D.",
+            "year": "2025",
+            "url": "https://pureportal.coventry.ac.uk/en/publications/predicting-at-risk-programming-students-in-small-imbalanced-datas/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "Projective Delineability for Single Cell Construction.",
+            "authors": "England, M.",
+            "year": "2025",
+            "url": "https://pureportal.coventry.ac.uk/en/publications/projective-delineability-for-single-cell-construction/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "Data and code for the paper New heuristic to choose a cylindrical algebraic decomposition variable ordering motivated by complexity analysis",
+            "authors": "England, M.",
+            "year": "2022",
+            "url": "https://pureportal.coventry.ac.uk/en/datasets/data-and-code-for-the-paper-new-heuristic-to-choose-a-cylindrical/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "A machine learning based software pipeline to pick the variable ordering for algorithms with polynomial inputs",
+            "authors": "England, M.",
+            "year": "2020",
+            "url": "https://pureportal.coventry.ac.uk/en/datasets/a-machine-learning-based-software-pipeline-to-pick-the-variable-o/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "Datset of automated economic reasoning problems for QE / SMT",
+            "authors": "England, M.",
+            "year": "2018",
+            "url": "https://pureportal.coventry.ac.uk/en/datasets/datset-of-automated-economic-reasoning-problems-for-qe-smt/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "Dataset supporting the paper: \"A Case Study on the Parametric Occurrence of Multiple Steady States\"",
+            "authors": "England, M.",
+            "year": "2017",
+            "url": "https://pureportal.coventry.ac.uk/en/datasets/dataset-supporting-the-paper-a-case-study-on-the-parametric-occur/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "Software supporting the paper: \"Comparing machine learning models to choose the variable ordering for cylindrical algebraic decomposition\"",
+            "authors": "England, M.",
+            "year": "2019",
+            "url": "https://pureportal.coventry.ac.uk/en/datasets/software-supporting-the-paper-comparing-machine-learning-models-t/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "International Symposium on Symbolic Computation in Software Science",
+            "authors": "England, M.",
+            "year": "2016",
+            "url": "https://pureportal.coventry.ac.uk/en/activities/international-symposium-on-symbolic-computation-in-software-scien/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "International Workshop on Computer Algebra in Scientific Computing",
+            "authors": "England, M.",
+            "year": "2016",
+            "url": "https://pureportal.coventry.ac.uk/en/activities/international-workshop-on-computer-algebra-in-scientific-computin/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "40th International Symposium on Symbolic and Algebraic Computation (ISSAC)",
+            "authors": "England, M.",
+            "year": "2015",
+            "url": "https://pureportal.coventry.ac.uk/en/activities/40th-international-symposium-on-symbolic-and-algebraic-computatio/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "Conferences on Intelligent Computer Mathematics",
+            "authors": "England, M.",
+            "year": "2015",
+            "url": "https://pureportal.coventry.ac.uk/en/activities/conferences-on-intelligent-computer-mathematics/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "International Symposium on Symbolic and Numeric Algorithms for Scientific Computing",
+            "authors": "England, M.",
+            "year": "2015",
+            "url": "https://pureportal.coventry.ac.uk/en/activities/international-symposium-on-symbolic-and-numeric-algorithms-for-sc/",
+            "crawled_from": "pure_portal_selenium"
+        }
+    ],
+    "crawled_at": 1769744508.3930821
+}

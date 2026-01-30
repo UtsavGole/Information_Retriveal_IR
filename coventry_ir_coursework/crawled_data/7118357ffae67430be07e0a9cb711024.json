@@ -1,0 +1,20 @@
+{
+    "source_url": "https://pureportal.coventry.ac.uk/en/persons/faizan-ahmed/",
+    "publications": [
+        {
+            "title": "Learning from less: SINDy Surrogates in RL",
+            "authors": "Dixit, A.",
+            "year": "2025",
+            "url": "https://pureportal.coventry.ac.uk/en/publications/learning-from-less-sindy-surrogates-in-rl/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "Reinforcement Learning for Building Control: Direct Actuator or PID-Mediated Control?",
+            "authors": "Dixit, A.",
+            "year": "2025",
+            "url": "https://pureportal.coventry.ac.uk/en/publications/reinforcement-learning-for-building-control-direct-actuator-or-pi/",
+            "crawled_from": "pure_portal_selenium"
+        }
+    ],
+    "crawled_at": 1769744520.5589814
+}

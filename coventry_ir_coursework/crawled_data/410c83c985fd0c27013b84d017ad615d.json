@@ -1,0 +1,48 @@
+{
+    "source_url": "https://pureportal.coventry.ac.uk/en/persons/rohit-bhagat/",
+    "publications": [
+        {
+            "title": "British Council MRes scholars - Women in STEM",
+            "authors": "Halford, A.",
+            "year": "0000",
+            "url": "https://pureportal.coventry.ac.uk/en/projects/british-council-mres-scholars-women-in-stem/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "Intelligent lithium plating detection and prediction method for Li-ion batteries based on random forest model",
+            "authors": "Guo, Y.",
+            "year": "2025",
+            "url": "https://pureportal.coventry.ac.uk/en/publications/intelligent-lithium-plating-detection-and-prediction-method-for-l/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "GaN Transistors\u2019 Radiated Switching Noise Source Evidenced by Hall Sensor Experiments Toward Integration",
+            "authors": "Marsic, V.",
+            "year": "2024",
+            "url": "https://pureportal.coventry.ac.uk/en/publications/gan-transistors-radiated-switching-noise-source-evidenced-by-hall/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "In Operando Optical Analysis of Electrolyte Colour Change and Its Correlation to Capacity Fade in Li-Ion Cells at Elevated Temperatures",
+            "authors": "Sattar, S.",
+            "year": "2024",
+            "url": "https://pureportal.coventry.ac.uk/en/publications/in-operando-optical-analysis-of-electrolyte-colour-change-and-its/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "Instrumentation of novel optical sensor technology to detect the real-time electrolyte colour change in Li-on pouch cells",
+            "authors": "Sattar, S.",
+            "year": "2024",
+            "url": "https://pureportal.coventry.ac.uk/en/publications/instrumentation-of-novel-optical-sensor-technology-to-detect-the-/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "The effect of copper doping in \u03b1-MnO2 as cathode material for aqueous Zinc-ion batteries",
+            "authors": "Sahib, A. J. S.",
+            "year": "2024",
+            "url": "https://pureportal.coventry.ac.uk/en/publications/the-effect-of-copper-doping-in-%CE%B1-mno2-as-cathode-material-for-aqu/",
+            "crawled_from": "pure_portal_selenium"
+        }
+    ],
+    "crawled_at": 1769744599.7452378
+}

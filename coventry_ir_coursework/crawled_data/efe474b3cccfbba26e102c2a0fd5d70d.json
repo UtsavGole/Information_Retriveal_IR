@@ -1,0 +1,76 @@
+{
+    "source_url": "https://pureportal.coventry.ac.uk/en/persons/fei-he/",
+    "publications": [
+        {
+            "title": "A Hybrid Physics-Informed Neural Network: SEIRD Model for Forecasting COVID-19 Intensive Care Unit Demand in England",
+            "authors": "Ajao-Olarinoye, M.",
+            "year": "2025",
+            "url": "https://pureportal.coventry.ac.uk/en/publications/a-hybrid-physics-informed-neural-network-seird-model-for-forecast/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "EEG Signal Processing Techniques and Applications\u20142nd Edition",
+            "authors": "He, F.",
+            "year": "2025",
+            "url": "https://pureportal.coventry.ac.uk/en/publications/eeg-signal-processing-techniques-and-applications2nd-edition/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "Evaluating brain electroencephalogram signal dynamics across cognitive disorders using information geometry",
+            "authors": "Kim, E.-J.",
+            "year": "2025",
+            "url": "https://pureportal.coventry.ac.uk/en/publications/evaluating-brain-electroencephalogram-signal-dynamics-across-cogn/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "MSA-CNN: A Lightweight Multi-Scale CNN with Attention for Sleep Stage Classification",
+            "authors": "Goerttler, S.",
+            "year": "2025",
+            "url": "https://pureportal.coventry.ac.uk/en/publications/msa-cnn-a-lightweight-multi-scale-cnn-with-attention-for-sleep-st/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "Balancing Spectral, Temporal and Spatial Information for EEG-based Alzheimer\u2019s Disease Classification",
+            "authors": "Goerttler, S.",
+            "year": "2024",
+            "url": "https://pureportal.coventry.ac.uk/en/publications/balancing-spectral-temporal-and-spatial-information-for-eeg-based/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "46th Annual International Conference of the IEEE Engineering in Medicine and Biology Society",
+            "authors": "He, F.",
+            "year": "2024",
+            "url": "https://pureportal.coventry.ac.uk/en/activities/46th-annual-international-conference-of-the-ieee-engineering-in-m/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "IEEE Signal Processing in Medicine and Biology Symposium",
+            "authors": "He, F.",
+            "year": "2023",
+            "url": "https://pureportal.coventry.ac.uk/en/activities/ieee-signal-processing-in-medicine-and-biology-symposium/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "Healthcare Technology Letters (Journal)",
+            "authors": "He, F.",
+            "year": "2022",
+            "url": "https://pureportal.coventry.ac.uk/en/activities/healthcare-technology-letters-journal/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "Sensors (Journal)",
+            "authors": "He, F.",
+            "year": "2022",
+            "url": "https://pureportal.coventry.ac.uk/en/activities/sensors-journal-5/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "UKRI Future Leaders Fellowships Peer Review College (External organisation)",
+            "authors": "He, F.",
+            "year": "2021",
+            "url": "https://pureportal.coventry.ac.uk/en/activities/ukri-future-leaders-fellowships-peer-review-college-external-orga/",
+            "crawled_from": "pure_portal_selenium"
+        }
+    ],
+    "crawled_at": 1769744483.26834
+}

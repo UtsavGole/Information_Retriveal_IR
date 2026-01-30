@@ -1,0 +1,48 @@
+{
+    "source_url": "https://pureportal.coventry.ac.uk/en/persons/dan-flood/",
+    "publications": [
+        {
+            "title": "Predicting At-Risk Programming Students in Small Imbalanced Datasets using Synthetic Data",
+            "authors": "Flood, D.",
+            "year": "2025",
+            "url": "https://pureportal.coventry.ac.uk/en/publications/predicting-at-risk-programming-students-in-small-imbalanced-datas/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "Application of Amazon Web Services within teaching & learning at Coventry University Group",
+            "authors": "Flood, D.",
+            "year": "2022",
+            "url": "https://pureportal.coventry.ac.uk/en/publications/application-of-amazon-web-services-within-teaching-amp-learning-a/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "AWS Summit 2022- Digital Skills: Creating Opportunity for All",
+            "authors": "Flood, D.",
+            "year": "2022",
+            "url": "https://pureportal.coventry.ac.uk/en/activities/aws-summit-2022-digital-skills-creating-opportunity-for-all/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "BETT 2022 Conference: Higher Education and pathwaying students into employment",
+            "authors": "Flood, D.",
+            "year": "2022",
+            "url": "https://pureportal.coventry.ac.uk/en/activities/bett-2022-conference-higher-education-and-pathwaying-students-int/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "CanvasCon Online 2020: AWS Educate at CU Coventry",
+            "authors": "Flood, D.",
+            "year": "2020",
+            "url": "https://pureportal.coventry.ac.uk/en/activities/canvascon-online-2020-aws-educate-at-cu-coventry/",
+            "crawled_from": "pure_portal_selenium"
+        },
+        {
+            "title": "Coventry University Group Empowers Next Generation of IT Professionals Using AWS Educate and AWS Academy",
+            "authors": "Flood, D.",
+            "year": "0000",
+            "url": "https://pureportal.coventry.ac.uk/en/clippings/coventry-university-group-empowers-next-generation-of-it-professi/",
+            "crawled_from": "pure_portal_selenium"
+        }
+    ],
+    "crawled_at": 1769744665.6550105
+}

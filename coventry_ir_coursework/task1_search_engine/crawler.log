@@ -1,0 +1,15 @@
+2026-01-30 01:36:01,323 INFO Crawling page 1: https://pureportal.coventry.ac.uk/en/organisations/ics-research-centre-for-computational-science-and-mathematical-mo/publications/
+2026-01-30 01:36:01,443 ERROR Failed to fetch https://pureportal.coventry.ac.uk/en/organisations/ics-research-centre-for-computational-science-and-mathematical-mo/publications/: 403
+2026-01-30 01:36:01,453 INFO Crawl session finished.
+2026-01-30 08:21:46,427 INFO Crawling page 1: https://pureportal.coventry.ac.uk/en/organisations/ics-research-centre-for-computational-science-and-mathematical-mo/publications/
+2026-01-30 08:21:46,726 ERROR Failed to fetch https://pureportal.coventry.ac.uk/en/organisations/ics-research-centre-for-computational-science-and-mathematical-mo/publications/: 403
+2026-01-30 08:21:46,726 INFO Crawl session finished.
+2026-01-30 08:38:03,366 INFO Crawling page 1: https://pureportal.coventry.ac.uk/en/organisations/ics-research-centre-for-computational-science-and-mathematical-mo/publications/
+2026-01-30 08:38:03,475 ERROR Failed to fetch https://pureportal.coventry.ac.uk/en/organisations/ics-research-centre-for-computational-science-and-mathematical-mo/publications/: 403
+2026-01-30 08:38:03,476 INFO Crawl session finished.
+2026-01-30 08:38:20,174 INFO Crawling page 1: https://pureportal.coventry.ac.uk/en/organisations/ics-research-centre-for-computational-science-and-mathematical-mo/publications/
+2026-01-30 08:38:20,227 ERROR Failed to fetch https://pureportal.coventry.ac.uk/en/organisations/ics-research-centre-for-computational-science-and-mathematical-mo/publications/: 403
+2026-01-30 08:38:20,228 INFO Crawl session finished.
+2026-01-30 08:40:19,504 INFO Crawling page 1: https://pureportal.coventry.ac.uk/en/organisations/ics-research-centre-for-computational-science-and-mathematical-mo/publications/
+2026-01-30 08:40:19,552 ERROR Failed to fetch https://pureportal.coventry.ac.uk/en/organisations/ics-research-centre-for-computational-science-and-mathematical-mo/publications/: 403
+2026-01-30 08:40:19,553 INFO Crawl session finished.

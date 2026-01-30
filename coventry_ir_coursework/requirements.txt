@@ -1,0 +1,9 @@
+flask
+requests
+beautifulsoup4
+nltk
+scikit-learn
+numpy
+pandas
+selenium
+webdriver-manager

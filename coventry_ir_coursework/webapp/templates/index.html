@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coventry Scholar Search</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Coventry Scholar</div>
+        <nav>
+            <button onclick="showTab('search')" class="active" id="btn-search">Search Engine</button>
+            <button onclick="showTab('classify')" id="btn-classify">Document Classifier</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        
+        <!-- SEARCH SECTION -->
+        <section id="search-section">
+            <div class="search-box">
+                <form action="/search" method="GET">
+                    <input type="text" name="q" placeholder="Search for publications..." value="{{ query if query else '' }}">
+                    <button type="submit">Search</button>
+                    <div class="options">
+                        <label>Group by:</label>
+                        <select name="group" onchange="this.form.submit()">
+                            <option value="none" {% if group_by == 'none' %}selected{% endif %}>None</option>
+                            <option value="year" {% if group_by == 'year' %}selected{% endif %}>Year</option>
+                            <option value="authors" {% if group_by == 'authors' %}selected{% endif %}>Author</option>
+                        </select>
+                    </div>
+                </form>
+            </div>
+
+            {% if error %}
+            <div class="error">{{ error }}</div>
+            {% endif %}
+
+            <div class="results">
+                {% if results %}
+                    <div class="stats">{{ results|length }} results found</div>
+                    {% for result in results %}
+                    <div class="result-item">
+                        <h3><a href="{{ result.url }}">{{ result.title }}</a></h3>
+                        <div class="meta">{{ result.authors }} - {{ result.year }}</div>
+                        <div class="snippet">Relevance Score: {{ result.score }}</div>
+                    </div>
+                    {% endfor %}
+                {% elif grouped_results %}
+                     {% for group, items in grouped_results.items() %}
+                        <div class="group-header">{{ group }}</div>
+                        {% for result in items %}
+                        <div class="result-item grouped">
+                            <h3><a href="{{ result.url }}">{{ result.title }}</a></h3>
+                            <div class="meta">{{ result.authors }}</div>
+                            <div class="snippet">Score: {{ result.score }}</div>
+                        </div>
+                        {% endfor %}
+                     {% endfor %}
+                {% elif query %}
+                    <p>No results found.</p>
+                {% endif %}
+            </div>
+        </section>
+
+        <!-- CLASSIFICATION SECTION -->
+        <section id="classify-section" style="display: none;">
+            <div class="classify-box">
+                <h2>Document Classification</h2>
+                <p>Enter text to classify it into Business, Entertainment, or Health.</p>
+                <textarea id="classify-text" rows="6" placeholder="Paste article text here..."></textarea>
+                <button onclick="classifyText()">Classify</button>
+            </div>
+            <div id="classification-result" class="hidden">
+                <h3>Prediction: <span id="pred-category" class="highlight"></span></h3>
+                <p>Confidence: <span id="pred-confidence"></span></p>
+                <div id="pred-chart"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        function showTab(tab) {
+            document.getElementById('search-section').style.display = tab === 'search' ? 'block' : 'none';
+            document.getElementById('classify-section').style.display = tab === 'classify' ? 'block' : 'none';
+            document.getElementById('btn-search').classList.toggle('active', tab === 'search');
+            document.getElementById('btn-classify').classList.toggle('active', tab === 'classify');
+        }
+
+        async function classifyText() {
+            const text = document.getElementById('classify-text').value;
+            const resDiv = document.getElementById('classification-result');
+            
+            if (!text) return;
+
+            const formData = new FormData();
+            formData.append('text', text);
+
+            try {
+                const response = await fetch('/classify', {
+                    method: 'POST',
+                    body: formData
+                });
+                const data = await response.json();
+                
+                if (data.error) {
+                    alert(data.error);
+                } else {
+                    document.getElementById('pred-category').innerText = data.category;
+                    document.getElementById('pred-confidence').innerText = (data.confidence * 100).toFixed(2) + '%';
+                    resDiv.classList.remove('hidden');
+                }
+            } catch (e) {
+                console.error(e);
+            }
+        }
+    </script>
+</body>
+</html>
